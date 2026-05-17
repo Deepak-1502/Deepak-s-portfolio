@@ -70,6 +70,10 @@
         <div class="hero-cta animate-in delay-4">
           <a href="#contact" class="btn btn-primary">Get in Touch</a>
           <a href="#experience" class="btn btn-outline">View Work</a>
+          <a href="Deepak_K_SDET.pdf" download class="btn btn-resume" id="heroResumeDownload">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18v12m0 0l-4-4m4 4l4-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Resume
+          </a>
         </div>
         <div class="hero-stats animate-in delay-5">
           <div class="stat"><span class="stat-num" data-target="2.5">0</span><span>+</span><span
@@ -154,6 +158,16 @@
               <span class="pill">
                 <span>📍</span> Chennai, India
               </span>
+            </div>
+            <div class="resume-actions">
+              <a href="Deepak_K_SDET.pdf" download class="btn btn-sm btn-resume" id="aboutResumeDownload">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18v12m0 0l-4-4m4 4l4-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Download Resume
+              </a>
+              <button class="btn btn-sm btn-ghost" id="aboutResumeView" onclick="openResumeModal()">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                View Resume
+              </button>
             </div>
           </div>
           <div class="about-cards">
@@ -606,7 +620,60 @@
     </div>
   </footer>
 
+  <!-- ─── FLOATING RESUME FAB ─── -->
+  <a href="Deepak_K_SDET.pdf" download class="resume-fab" id="resumeFab" aria-label="Download Resume">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="14 2 14 8 20 8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="13" x2="8" y2="13" stroke="#fff" stroke-width="2" stroke-linecap="round"/><line x1="16" y1="17" x2="8" y2="17" stroke="#fff" stroke-width="2" stroke-linecap="round"/><polyline points="10 9 9 9 8 9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="fab-text">Resume</span>
+  </a>
+
+  <!-- ─── RESUME VIEWER MODAL ─── -->
+  <div class="resume-modal-overlay" id="resumeModal">
+    <div class="resume-modal">
+      <div class="resume-modal-header">
+        <h3>📄 Resume — Deepak K</h3>
+        <div class="resume-modal-actions">
+          <a href="Deepak_K_SDET.pdf" download class="btn btn-sm btn-resume" id="modalResumeDownload">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18v12m0 0l-4-4m4 4l4-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download
+          </a>
+          <button class="modal-close-btn" onclick="closeResumeModal()" aria-label="Close resume viewer">✕</button>
+        </div>
+      </div>
+      <div class="resume-modal-body">
+        <iframe src="" id="resumeIframe" title="Resume PDF Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
+  <script>
+    // Resume modal functions
+    function openResumeModal() {
+      const modal = document.getElementById('resumeModal');
+      const iframe = document.getElementById('resumeIframe');
+      iframe.src = 'Deepak_K_SDET.pdf';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeResumeModal() {
+      const modal = document.getElementById('resumeModal');
+      const iframe = document.getElementById('resumeIframe');
+      modal.classList.remove('active');
+      iframe.src = '';
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on overlay click
+    document.getElementById('resumeModal').addEventListener('click', function (e) {
+      if (e.target === this) closeResumeModal();
+    });
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeResumeModal();
+    });
+  </script>
 </body>
 
 </html>
