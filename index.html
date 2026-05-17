@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Deepak K – Software Development Engineer in Test (SDET). Automation & API Testing expert with 2.5+ years of experience using Java, Selenium WebDriver, REST Assured, and Cucumber BDD." />
+  <meta name="keywords"
+    content="SDET, Software Development Engineer in Test, Selenium, REST Assured, Automation Testing, Java, Cucumber, Deepak K" />
+  <meta property="og:title" content="Deepak K | SDET Portfolio" />
+  <meta property="og:description"
+    content="2.5+ years SDET with expertise in Selenium, REST Assured, BDD Cucumber, Jenkins CI/CD." />
+  <title>Deepak K | SDET Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ─── CURSOR GLOW ─── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ─── BACKGROUND PARTICLES ─── -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ─── NAVBAR ─── -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">
+        <span class="logo-bracket">&lt;</span>DK<span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon">🌙</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-tag animate-in">👋 Welcome to my portfolio</div>
+        <h1 class="hero-name animate-in delay-1">Deepak K</h1>
+        <div class="hero-title animate-in delay-2">
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-summary animate-in delay-3">
+          SDET with <strong>2.5+ years</strong> of experience in automation &amp; API testing using
+          <em>Java, Selenium WebDriver, REST Assured</em>, and <em>BDD Cucumber</em>.
+          Building robust test frameworks that accelerate delivery without compromising quality.
+        </p>
+        <div class="hero-cta animate-in delay-4">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="#experience" class="btn btn-outline">View Work</a>
+        </div>
+        <div class="hero-stats animate-in delay-5">
+          <div class="stat"><span class="stat-num" data-target="2.5">0</span><span>+</span><span
+              class="stat-label">Years Exp</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="100">0</span><span>+</span><span class="stat-label">Test
+              Cases</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="60">0</span><span>%</span><span
+              class="stat-label">Manual Effort ↓</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="50">0</span><span>+</span><span class="stat-label">API
+              Defects Found</span></div>
+        </div>
+      </div>
+      <div class="hero-visual animate-in delay-2">
+        <div class="hero-avatar-ring">
+          <div class="hero-avatar">
+            <img src="Deepak New passport.JPG" alt="Deepak K" class="avatar-photo" />
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="orbit orbit-3">
+            <div class="orbit-dot"></div>
+          </div>
+        </div>
+        <div class="floating-badge badge-1">
+          <span>☕</span> Java
+        </div>
+        <div class="floating-badge badge-2">
+          <span>🤖</span> Selenium
+        </div>
+        <div class="floating-badge badge-3">
+          <span>🔗</span> REST Assured
+        </div>
+        <div class="floating-badge badge-4">
+          <span>🥒</span> Cucumber BDD
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span>Scroll down</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / About</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-lead">
+              I'm a <strong>Software Development Engineer in Test (SDET)</strong> based in Chennai, India, currently
+              working at <strong>Virtusa Consulting Services</strong> with Citi Bank as a client.
+            </p>
+            <p>
+              My expertise lies in building and maintaining robust <strong>BDD Cucumber automation frameworks</strong>,
+              executing automated test suites, and validating REST APIs across complex financial systems. I bridge the
+              gap between development and quality assurance by writing clean, maintainable test code.
+            </p>
+            <p>
+              I'm passionate about <strong>shifting quality left</strong>—catching bugs early through automation, CI/CD
+              integration, and collaborative Agile practices, so teams can ship faster with greater confidence.
+            </p>
+            <div class="about-contact-pills">
+              <a href="mailto:deepakkailasam1502@gmail.com" class="pill">
+                <span>📧</span> deepakkailasam1502@gmail.com
+              </a>
+              <a href="tel:+919360469489" class="pill">
+                <span>📱</span> +91 9360469489
+              </a>
+              <a href="https://linkedin.com/in/deepak-k-832a06211" target="_blank" rel="noopener" class="pill">
+                <span>💼</span> LinkedIn
+              </a>
+              <span class="pill">
+                <span>📍</span> Chennai, India
+              </span>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="about-card glass">
+              <div class="about-card-icon">🎯</div>
+              <h3>Test Automation</h3>
+              <p>Building scalable, maintainable automation frameworks using Selenium WebDriver and BDD Cucumber.</p>
+            </div>
+            <div class="about-card glass">
+              <div class="about-card-icon">🔌</div>
+              <h3>API Testing</h3>
+              <p>Validating RESTful APIs with REST Assured &amp; Postman, ensuring 100% data consistency.</p>
+            </div>
+            <div class="about-card glass">
+              <div class="about-card-icon">🚀</div>
+              <h3>CI/CD Integration</h3>
+              <p>Running automated suites in Jenkins pipelines for stable, rapid release cycles.</p>
+            </div>
+            <div class="about-card glass">
+              <div class="about-card-icon">🐛</div>
+              <h3>Defect Management</h3>
+              <p>End-to-end defect lifecycle management with JIRA and root cause analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Skills</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🤖</span>
+              <h3>Test Automation</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Selenium WebDriver</span>
+              <span class="skill-tag">Playwright</span>
+              <span class="skill-tag">TestNG</span>
+              <span class="skill-tag">JUnit</span>
+              <span class="skill-tag">Page Object Model</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🔌</span>
+              <h3>API Testing</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">REST Assured</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">REST API Validation</span>
+              <span class="skill-tag">JSON</span>
+              <span class="skill-tag">API Automation</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🧰</span>
+              <h3>Frameworks &amp; Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">BDD Cucumber</span>
+              <span class="skill-tag">Gherkin</span>
+              <span class="skill-tag">Maven</span>
+              <span class="skill-tag">Jenkins</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">💻</span>
+              <h3>Languages &amp; DB</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🔧</span>
+              <h3>DevOps &amp; Version Control</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Bitbucket</span>
+              <span class="skill-tag">CI/CD Pipelines</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">📋</span>
+              <h3>Project &amp; Defect Mgmt</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">JIRA</span>
+              <span class="skill-tag">Confluence</span>
+              <span class="skill-tag">Defect Lifecycle</span>
+              <span class="skill-tag">Root Cause Analysis</span>
+              <span class="skill-tag">Agile / Scrum</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Proficiency bars -->
+        <div class="proficiency-section">
+          <h3 class="proficiency-title">Core Proficiency</h3>
+          <div class="proficiency-bars">
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>Java &amp; Selenium WebDriver</span><span
+                  class="prof-percent">90%</span></div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>BDD Cucumber / Gherkin</span><span class="prof-percent">88%</span></div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>REST Assured &amp; API Testing</span><span
+                  class="prof-percent">85%</span></div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>Postman &amp; API Automation</span><span class="prof-percent">85%</span>
+              </div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>Jenkins &amp; CI/CD</span><span class="prof-percent">78%</span></div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="78"></div>
+              </div>
+            </div>
+            <div class="prof-bar-item">
+              <div class="prof-bar-label"><span>Git &amp; Version Control</span><span class="prof-percent">80%</span>
+              </div>
+              <div class="prof-bar-track">
+                <div class="prof-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ─── -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 / Experience</span>
+          <h2 class="section-title">Work History</h2>
+        </div>
+        <div class="timeline">
+
+          <!-- Virtusa / Citi Japan Apps -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="job-title">Associate Engineer – SDET</h3>
+                  <span class="company-name">Virtusa Consulting Services</span>
+                </div>
+                <span class="job-date">Jan 2024 – May 2026</span>
+              </div>
+
+              <div class="client-block">
+                <div class="client-tag">Client: Citi Bank – Japan Apps</div>
+                <ul class="achievement-list">
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Developed and executed <strong>100+ automated UI test cases</strong> using Java &amp; Selenium
+                    WebDriver, reducing manual regression effort by <strong>60%</strong>.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Built and maintained a <strong>BDD Cucumber framework</strong> with Gherkin &amp; Page Object Model,
+                    improving test readability and cutting maintenance effort by <strong>45%</strong>.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Implemented JUnit-based assertions, test runners, and reports, boosting defect detection accuracy
+                    and test reliability.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Identified, logged, and tracked <strong>30+ functional defects</strong> in close collaboration with
+                    development teams for timely resolution.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Executed automated test suites in <strong>Jenkins CI/CD pipelines</strong>, enabling stable and
+                    faster releases.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Conducted sanity, regression, and smoke testing to ensure ongoing application stability.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Actively participated in Agile/Scrum ceremonies — sprint planning, daily stand-ups, and
+                    retrospectives.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="client-block">
+                <div class="client-tag">Client: Citi Bank – TMS (Transaction Management System)</div>
+                <ul class="achievement-list">
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Performed API testing for Citi's TMS to validate transaction payload data accuracy and business rule
+                    compliance.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Tested RESTful APIs using <strong>Postman</strong>, validating request/response payloads, headers,
+                    auth tokens, and HTTP status codes.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Validated JSON responses against functional requirements and ensured <strong>100% data
+                      consistency</strong> across UI, API, and database layers.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Identified and documented <strong>50+ API defects</strong> in defect management tools, reducing
+                    production leakage by <strong>25%</strong>.
+                  </li>
+                  <li>
+                    <span class="ach-icon">✅</span>
+                    Leveraged Postman Collections and Environment variables to streamline test execution and improve
+                    testing efficiency by <strong>40%</strong>.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tech-stack-used">
+                <span class="tech-chip">Java</span>
+                <span class="tech-chip">Selenium WebDriver</span>
+                <span class="tech-chip">BDD Cucumber</span>
+                <span class="tech-chip">JUnit</span>
+                <span class="tech-chip">REST Assured</span>
+                <span class="tech-chip">Postman</span>
+                <span class="tech-chip">Jenkins</span>
+                <span class="tech-chip">JIRA</span>
+                <span class="tech-chip">Bitbucket</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROJECTS ─── -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 / Projects</span>
+          <h2 class="section-title">Key Initiatives</h2>
+        </div>
+        <div class="projects-grid">
+
+          <div class="project-card glass">
+            <div class="project-card-top">
+              <div class="project-icon">🏦</div>
+              <div class="project-links">
+                <span class="proj-type-badge">Enterprise</span>
+              </div>
+            </div>
+            <h3 class="project-title">Citi Bank Japan Apps – UI Test Automation</h3>
+            <p class="project-desc">
+              Designed and implemented a full-scale BDD Cucumber automation framework for Citi Bank's Japan Apps
+              division using Java and Selenium WebDriver with the Page Object Model pattern. Achieved a 60% reduction in
+              manual regression effort across 100+ test cases integrated into Jenkins CI/CD.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">100+</span><span class="metric-label">Test Cases</span></div>
+              <div class="metric"><span class="metric-val">60%</span><span class="metric-label">Less Manual Work</span>
+              </div>
+              <div class="metric"><span class="metric-val">45%</span><span class="metric-label">↓ Maintenance</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="p-tech">Java</span>
+              <span class="p-tech">Selenium WebDriver</span>
+              <span class="p-tech">BDD Cucumber</span>
+              <span class="p-tech">JUnit</span>
+              <span class="p-tech">Jenkins</span>
+              <span class="p-tech">POM</span>
+            </div>
+          </div>
+
+          <div class="project-card glass">
+            <div class="project-card-top">
+              <div class="project-icon">💳</div>
+              <div class="project-links">
+                <span class="proj-type-badge">Enterprise</span>
+              </div>
+            </div>
+            <h3 class="project-title">Citi Bank TMS – API Test Automation</h3>
+            <p class="project-desc">
+              Built comprehensive API test coverage for Citi's Transaction Management System, validating REST API
+              payloads, headers, authentication tokens, and HTTP response codes. Streamlined execution using Postman
+              Collections and Environment variables, uncovering 50+ defects and reducing production leakage by 25%.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">50+</span><span class="metric-label">API Defects</span></div>
+              <div class="metric"><span class="metric-val">25%</span><span class="metric-label">↓ Prod Leakage</span>
+              </div>
+              <div class="metric"><span class="metric-val">40%</span><span class="metric-label">↑ Efficiency</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="p-tech">REST Assured</span>
+              <span class="p-tech">Postman</span>
+              <span class="p-tech">JSON</span>
+              <span class="p-tech">REST APIs</span>
+              <span class="p-tech">MySQL</span>
+              <span class="p-tech">JIRA</span>
+            </div>
+          </div>
+
+          <div class="project-card glass">
+            <div class="project-card-top">
+              <div class="project-icon">⚙️</div>
+              <div class="project-links">
+                <span class="proj-type-badge">Framework</span>
+              </div>
+            </div>
+            <h3 class="project-title">BDD Cucumber Framework Architecture</h3>
+            <p class="project-desc">
+              Architected a scalable, reusable BDD automation framework leveraging Gherkin syntax for human-readable
+              test scenarios, Page Object Model for UI abstraction, Maven for build management, and Jenkins for
+              continuous integration—enabling non-technical stakeholders to review test scenarios.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">BDD</span><span class="metric-label">Architecture</span>
+              </div>
+              <div class="metric"><span class="metric-val">POM</span><span class="metric-label">Pattern</span></div>
+              <div class="metric"><span class="metric-val">CI/CD</span><span class="metric-label">Integrated</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="p-tech">Cucumber</span>
+              <span class="p-tech">Gherkin</span>
+              <span class="p-tech">Maven</span>
+              <span class="p-tech">Jenkins</span>
+              <span class="p-tech">Bitbucket</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EDUCATION ─── -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+        <div class="edu-card glass">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-info">
+            <h3 class="edu-degree">B.E. Electronics and Communication Engineering</h3>
+            <p class="edu-institution">KPR Institute of Engineering and Technology</p>
+            <p class="edu-location">📍 Coimbatore, India</p>
+            <p class="edu-duration">July 2019 – April 2023</p>
+          </div>
+          <div class="edu-badge">
+            <span>ECE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-sub">Open to exciting SDET &amp; QA opportunities. Let's build quality software together.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card glass" id="contact-email">
+            <div class="contact-card-icon">📧</div>
+            <h3>Email</h3>
+            <a href="mailto:deepakkailasam1502@gmail.com">deepakkailasam1502@gmail.com</a>
+          </div>
+          <div class="contact-card glass" id="contact-phone">
+            <div class="contact-card-icon">📱</div>
+            <h3>Phone</h3>
+            <a href="tel:+919360469489">+91 9360469489</a>
+          </div>
+          <div class="contact-card glass" id="contact-linkedin">
+            <div class="contact-card-icon">💼</div>
+            <h3>LinkedIn</h3>
+            <a href="https://linkedin.com/in/deepak-k-832a06211" target="_blank"
+              rel="noopener">linkedin.com/in/deepak-k-832a06211</a>
+          </div>
+          <div class="contact-card glass" id="contact-location">
+            <div class="contact-card-icon">📍</div>
+            <h3>Location</h3>
+            <p>Chennai, India</p>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo"><span class="logo-bracket">&lt;</span>DK<span class="logo-bracket">/&gt;</span></span>
+      <p class="footer-copy">© 2025 Deepak K · Chennai, India</p>
+      <div class="footer-links">
+        <a href="mailto:deepakkailasam1502@gmail.com" aria-label="Email">📧</a>
+        <a href="https://linkedin.com/in/deepak-k-832a06211" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+        <a href="tel:+919360469489" aria-label="Phone">📱</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
